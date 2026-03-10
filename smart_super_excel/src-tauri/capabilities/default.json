@@ -1,0 +1,24 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "enables the default permissions",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "shell:allow-spawn",
+    "shell:allow-execute",
+    "dialog:allow-open",
+    {
+      "identifier": "shell:default",
+      "allow": [
+        {
+          "name": "duckdb",
+          "sidecar": true,
+          "args": true
+        }
+      ]
+    }
+  ]
+}
